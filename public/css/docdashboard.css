@@ -1,0 +1,331 @@
+/* Styles pour le header */
+html{
+    scroll-behavior: smooth;
+  }
+  header {
+      background-color:  #23578b;
+      padding: 20px 0 20px 0;
+      display: flex;
+      justify-content: space-between;
+      position:fixed;
+      height: 40px;
+      width:100%;
+      top: 0;
+      left: 0;
+  
+    
+      
+    }
+     
+    nav ul {
+      margin-top: 5px;
+      padding: 0;
+      list-style: none;
+      }
+      
+      nav li {
+      display: inline-block;
+      margin-right: 20px;
+      }
+      
+      nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      }
+      
+      nav a:hover {
+      text-decoration: underline;
+      }
+  
+      .logo{
+        margin-left: 30px;
+        font-size: 20px;
+        margin-top: 5px;
+        text-decoration: none;
+    }
+  
+    .appname+.appname{
+      margin-left: 0px;
+      font-weight: bolder;
+      text-decoration: none;
+  }
+    
+    .title a{
+      margin-top: 5px;
+      padding: 0 10px;
+       color: white;
+       text-decoration: none;
+       font-size: 20px;
+    }
+    .title a:hover{
+      text-decoration: underline;
+     
+    }
+  
+    /* Styles pour la section hero */
+    
+    .image-text-cont {
+  
+      background-image: url('240_F_568803904_WKht5nDKlEzMaC6hQFSnLLXdWNFK0WR5.jpg');
+      background-size: cover;
+      background-position: center;
+      color: rgb(0, 0, 0);
+      text-align: center;
+  
+    }
+    
+    .image-text-cont h1 {
+      font-size: 50px;
+      
+    }
+    
+    .image-text-cont p {
+      font-size: 24px;
+      margin-bottom: 40px;
+      font-weight: bolder;
+      color: black;
+    }
+    
+    .image-text-cont a {
+      color:black;
+      padding: 12px 20px;
+      font-size: 25px;
+      cursor: pointer;
+      text-decoration: none;
+      
+      transition: background-color 0.2s ease-in-out;
+    }
+    
+    .image-text-cont button:hover {
+      background-color: #005daa;
+    }
+    
+    /* Styles pour la section services */
+    
+    .services {
+      padding: 50px 0;
+    }
+    
+    .services h3 {
+      font-size: 36px;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    
+    .services ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      list-style: none;
+    }
+    
+    .services li {
+      width: 300px;
+      margin-right: 40px;
+      margin-bottom: 40px;
+      text-align: center;
+      text-decoration: none;
+    }
+    
+    .services img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 5px;
+      margin-bottom: 20px;
+    }
+    
+    .services h4  {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+    .services ul li a{
+      text-decoration: none;
+      color: #000000;
+  
+    }
+  
+    .services p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+    
+    /* Styles pour la section doctors */
+    
+    .doctors {
+      padding: 50px 0;
+      background-color: #f8f8f8;
+    }
+    
+    .doctors h3 {
+      font-size: 36px;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    
+    .doctors ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      list-style: none;
+    }
+    
+    .doctors li {
+      width: 300px;
+      margin-right: 40px;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+    
+    .doctors img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 20px;
+    }
+    
+    .doctors h4 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+    
+    .doctors p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+    
+                  /*footer*/
+  .footer{
+    background: rgb(191, 227, 238);
+    padding-bottom: 8rem;
+  
+  }
+  
+  .footer .box-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:1.5rem;
+  }
+  
+  .footer .box-container .box h3{
+    font-size: 2rem;
+    padding:1rem 0;
+    color:black;
+  }
+  
+  .footer .box-container .box a{
+    display: block;
+    font-size: 1.5rem;
+    padding:1rem 0;
+    color:rgb(32, 152, 189);
+  }
+  
+  .footer .box-container .box a i{
+    padding-right: .5rem;
+    color:rgb(99, 99, 84);
+  }
+  
+  .footer .box-container .box a:hover i{
+    padding-right: 1.5rem;
+  }
+  
+  .footer .credit{
+    text-align: center;
+    padding:1.5rem;
+    padding-top: 2.5rem;
+    margin-top: 2rem;
+    
+    box-shadow: 30px 30px 30px 30px rgb(93, 93, 97);
+    font-size: 2rem;
+    color:rgb(0, 102, 128);
+  }
+  
+    .image-text-cont{
+        text-align: center;
+         color: white;
+    
+  
+    }
+    .text-onimage {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    footer{
+  
+      width: 100%;
+      background:  #23578b;
+      height: 250px;
+      margin-top: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      
+     
+  }
+  
+  .footer-content{
+      width: 100%;
+      height:100% ;
+      
+      display: flex;
+      justify-content: space-around;
+      align-content: center;
+      
+  }
+  
+  .footer-sec{
+      
+      display: flex;
+      text-align: center;
+      flex-direction: column;
+  }
+  
+  .sec-title{
+      margin-top: 1em;
+      font-style: normal;
+      font-weight: bolder;
+      font-size: 30px;
+      line-height: 43px;
+      
+  
+      
+  }
+  
+  .sec-elements{
+      margin-top: 2em;
+      font-style: normal;
+      font-weight: 300;
+      font-size: 25px;
+      line-height: 50px;
+      list-style: none;
+      
+  }
+  
+  .footer-links{
+      text-decoration: none;
+      color: #000000;
+  }
+  .pulse-icon{
+      background: #23578b;
+      width: 100%;
+  
+  }
+  
+  .dash{ 
+    background-color: #000000;
+    margin-top: 4%;
+    justify-content: center;
+    width: 15%;
+    height: 47rem;
+
+    
+  } 
+  .pfp{
+    margin-top: 10%;
+    border-radius: 100%;
+    border: 3rem solid white;
+  } 

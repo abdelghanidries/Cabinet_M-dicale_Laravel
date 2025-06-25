@@ -1,0 +1,185 @@
+body {
+	font-family: Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+}
+
+header, nav, main, footer {
+	display: block;
+
+}
+.deconnexion button{
+	background-color: white;
+	padding: 15px;
+	text-align: center;
+	
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+	font-weight: bolder;
+	margin-left: 90px;
+}
+.deconnexion :hover{
+	cursor: pointer;
+	color: white;
+	background-color: grey;
+
+         
+
+} 
+ .hello{
+	background-color: #ffffff;
+	font-weight: bold;
+	font-size: large;
+	top: 20px;
+	color: #000000;
+	margin:10px;
+	height: fit-content;
+	padding: 5px 10px;
+	 border-radius: 15px;
+
+}
+header {
+    display: flex;
+	background-color: #003366;
+	color: #726969;
+    gap :3rem;
+	padding: 10px;
+	height: 50px;
+}
+header .slogan h3{
+    text-align: center;
+    left: 50%;
+
+}
+
+nav {
+	background-color: white;
+	
+	padding: 10px 20px;
+	height: 30px;
+}
+
+nav ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+nav li {
+	display: inline-block;
+	margin-right: 20px;
+    background-color: #01080c;
+}
+
+nav a {
+    
+	color: #000000;
+    background-color: #ffffff;
+	text-decoration: none;
+    
+    padding: 5px;
+	font-size: 20px;
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+	font-weight: bolder;
+
+
+}
+nav ul li{
+	margin-left: 10px;
+	margin-top: 5px;
+	
+}
+
+nav a:hover {
+	color: #4af1c8;
+	
+}
+
+main {
+	padding: 20px;
+}
+main h2{
+	text-align: center;
+}
+main p{
+	text-align: center;
+}
+main .slider{
+	
+	width:1500px;
+	height:300px;
+	border-radius:10px;
+	overflow:hidden;
+	background:#21bce2;   
+	box-shadow: 180px 34px 1767px rgb(3, 136, 141);
+	}
+	
+	.slides{
+		width:900px;
+		height:150px;
+		display:flex; 
+		animation-duration: 20s;
+		animation-name: mesImage;
+		animation-iteration-count:infinite;
+		}
+		
+		.slides input{ display:none; }
+		
+		.slide{
+		width:100%;
+	     }
+		
+		.slide img{
+			width:auto;
+			height:300px;
+			margin-bottom:-30px; 
+		}
+		@keyframes  mesImage{
+			0%{
+				transform: translateX(0);
+
+			}
+			25%{
+				transform: translateX(-240px);
+			}
+			50%{
+				transform: translateX(-480px);
+			}
+			75%{
+				transform: translateX(-1160px);
+			}
+			100%{
+				transform: translateX(0);
+			}
+
+
+		}
+
+h1, h2 {
+	margin: 0;
+}
+
+footer {
+	background-color: #333;
+	color: #fff;
+	padding: 10px;
+	text-align: center;
+	position: absolute;
+	bottom: 0;
+	width: 100%;
+}
+.acceuil-but{
+	
+	text-align: center;	
+	background-color:white;
+	
+}
+.acceuil-but:hover{
+color: white;
+background-color: #428bca ;
+
+}
+.espace-client-label{
+	font-size: 40px;
+	margin-top: 0px;
+
+}

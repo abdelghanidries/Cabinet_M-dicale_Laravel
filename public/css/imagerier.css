@@ -1,0 +1,276 @@
+/* imagerier.css */
+
+/* Variables */
+:root {
+    --primary-color: #e0f7fa;
+    --secondary-color: #007bff;
+    --text-color: #333;
+    --white: #fff;
+    --gray-light: #f7f7f7;
+    --border-color: #ddd;
+  }
+
+  /* Global Styles */
+  body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    color: var(--text-color);
+    background: var(--gray-light);
+    scroll-behavior: smooth; /* Smooth scroll behavior */
+}
+
+  a {
+    text-decoration: none;
+    color: var(--secondary-color);
+  }
+
+  ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  /* Navbar */
+ /* Réduire la hauteur de la navbar */
+.navbar {
+    height: 50px; /* Réduit la hauteur de la navbar */
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Ajouter des transitions pour masquer et afficher la navbar */
+.navbar-hidden {
+    top: -50px; /* Cache la navbar */
+    transition: top 0.3s;
+}
+
+.navbar-visible {
+    top: 0; /* Affiche la navbar */
+    transition: top 0.3s;
+}
+
+  .navbar-brand h2 {
+    margin: 0;
+    color: var(--secondary-color);
+  }
+
+  .navbar-menu {
+    display: flex;
+    gap: 1rem;
+  }
+
+  /* Modifier le padding pour aligner le contenu */
+.navbar-menu li a {
+    padding: 0.5rem 0.5rem;
+    transition: background 0.3s ease;
+}
+
+  .navbar-menu li a:hover {
+    background: var(--secondary-color);
+    color: var(--white);
+    border-radius: 4px;
+  }
+
+  .navbar-user {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    position: relative;
+  }
+
+  .navbar-user img {
+    border-radius: 50%;
+  }
+
+  .dropdown {
+    position: relative;
+  }
+
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: var(--primary-color);
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    right: 0;
+    top: 100%;
+    min-width: 160px;
+    z-index: 1;
+    border-radius: 4px;
+  }
+
+  .dropdown-content a {
+    color: var(--secondary-color);
+    padding: 12px 16px;
+    display: block;
+    transition: background 0.3s ease;
+  }
+
+  .dropdown-content a:hover {
+    background-color: var(--secondary-color);
+    color: var(--white);
+  }
+
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+
+  /* Sidebar */
+  .sidebar {
+    background-color: var(--primary-color);
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding-top: 60px;
+    transform: translateX(-250px);
+    transition: transform 0.3s ease;
+    box-shadow: 4px 0 8px rgba(0,0,0,0.1);
+    z-index: 100;
+  }
+
+  .sidebar.show {
+    transform: translateX(0);
+  }
+
+  .sidebar-header {
+    padding: 1rem;
+    text-align: center;
+    background: var(--secondary-color);
+    color: var(--white);
+  }
+
+  .sidebar-menu li a {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    transition: background 0.3s ease;
+  }
+
+  .sidebar-menu li a:hover {
+    background: var(--secondary-color);
+    color: var(--white);
+    border-radius: 4px;
+  }
+
+  .sidebar-menu li a i {
+    margin-right: 1rem;
+  }
+
+  /* Main Content */
+  /* Ajouter des marges pour éviter la superposition */
+.main-content {
+    margin-left: 250px;
+    padding: 2rem;
+    padding-top: 60px; /* Ajouter un padding en haut pour éviter la superposition avec la navbar */
+    transition: margin-left 0.3s ease;
+}
+
+  .main-content header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .main-content header h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--secondary-color);
+  }
+
+  .main-content header .search-wrapper {
+    display: flex;
+    align-items: center;
+  }
+
+  .main-content header .search-wrapper input {
+    border: 1px solid var(--border-color);
+    padding: 0.5rem;
+    border-radius: 4px;
+  }
+
+  .cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  .card-single {
+    background: var(--secondary-color);
+    color: var(--white);
+    padding: 2rem;
+    border-radius: 8px;
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+
+  .card-single h1 {
+    margin: 0;
+  }
+
+  .stats-container {
+    margin-top: 2rem;
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+
+  .recent-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  .card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 8px;
+    flex: 1;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .card-body {
+    margin-top: 1rem;
+  }
+
+  /* Responsive */
+  @media screen and (max-width: 768px) {
+    .navbar-menu {
+        display: none;
+    }
+
+    .sidebar {
+        transform: translateX(-250px);
+        position: fixed;
+    }
+
+    .sidebar.show {
+        transform: translateX(0);
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+    /* Ajouter des styles pour le tableau de bord caché */
+.dashboard-hidden {
+    display: none;
+}
+  }

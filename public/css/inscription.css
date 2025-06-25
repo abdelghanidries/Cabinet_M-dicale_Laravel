@@ -1,0 +1,174 @@
+
+
+.contener {
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #4f5bcb;
+}
+
+/* Style pour l'en-tête */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0c63bf;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  top: 0;
+  left: 0;
+}
+
+/* Style pour le logo */
+.logo img {
+  max-height: 60px;
+  max-width: 100px;
+}
+
+/* Style pour la navigation */
+nav {
+  display: flex;
+  align-items: center;
+}
+
+/* Style pour les éléments de navigation */
+nav .q,
+nav .title {
+  margin-left: 20px;
+}
+
+nav .q a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  font-size: 25px;
+}
+
+nav .title h1 {
+  margin: 0;
+  font-size: 35px;
+  font-weight: bold;
+  color: #333;
+  align-items: center;
+}
+
+    /* Main */
+    
+  
+    
+  
+  
+  /*
+  
+  h1 {
+      font-size: 36px;
+      color: #333;
+      text-align: center;
+      margin-top: 20px;
+      text-shadow: 2px 2px #ccc;
+    }
+  */
+  body{
+    background-color: white;
+
+  }
+  form {
+      max-width: 550px;
+      margin: auto;
+    
+      padding: 10px;
+      border: 1px solid black;
+      border-radius: 10px;
+      border-top: 10%;
+      padding-top: 5px;
+      background-color: #e9ecee;
+      
+     
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    input[type="date"],
+    input[type="password"] {
+      
+      width: 10     0px;
+      padding: 10px;
+      margin-bottom: 10px;
+      border: 1px solid #4d4444;
+      border-radius: 4px;
+    
+    }
+    button[type="submit"],
+    button[type="reset"],
+    button[type="button"] {
+      display: inline-block;
+      padding: 10px 20px;
+      margin-right: 10px;
+      border: none;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+  
+    button[type="submit"] {
+      background-color: #3ec742;
+      color: #fff;
+    }
+    button[type="submit"] :hover{
+      background-color: rgb(11, 117, 11);
+      color: #dee6eb;
+    }
+    
+    button[type="reset"] {
+      background-color: #087567;
+      color: #fff;
+    }
+    button[type="reset"] :hover{
+      background-color: #074b34;
+      color: #dee6eb;
+    }
+  
+    
+    button[type="button"] {
+      background-color: #158d87;
+      color: #fff;
+    }
+    button[type="button"]:hover{
+      background-color: #0b5f4a;
+      color: #ebfdff;
+    }
+    form{
+        margin-top: 31px;
+        
+    }
+    form div {
+        
+        margin-top: 10px;
+        display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    
+    label {
+      flex: 1;
+      margin-right: 10px;
+      font-weight: bolder;
+
+    }
+    
+    input {
+      flex: 3;
+    }
+    
+  .buttons{
+    justify-content: right;
+  }
+  .annuler{
+    text-decoration: none;
+    background-color: #158d87;
+    border-radius: 7%;
+    padding: 10px 20px;
+  }
+    
+    
+    
+    

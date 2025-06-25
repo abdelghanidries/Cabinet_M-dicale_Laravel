@@ -1,0 +1,197 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  header {
+    background-color:  #23578b;
+    padding: 10px 0 10px 0;
+    display: flex;
+    justify-content: space-between;
+  
+    height: 60px;
+    width:100%;
+    top: 0;
+    left: 0;
+    padding-top: 15px;
+  
+  
+    
+  }
+   
+  nav ul {
+    margin-top: 10px;
+    padding: 0;
+    list-style: none;
+    }
+    
+    nav li {
+    display: inline-block;
+    margin-right: 20px;
+    }
+    
+    nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    }
+    
+    nav a:hover {
+    text-decoration: underline;
+    }
+    .title h1 {
+      margin: 0;
+      font-size: 35px;
+      font-weight: bold;
+      color: #333;
+      align-items: center;
+    }
+  
+    .logo{
+      margin-left: 30px;
+      font-size: 20px;
+      margin-top: 5px;
+      text-decoration: none;
+  }
+  
+  main {
+    margin-top: 10px;
+    padding: 5px;
+  }
+
+  main .we{
+    padding-top: 2px;
+        font-size: 25px;
+        font-family: 'Courier New', Courier, monospace;
+        font-weight:bold ;
+        color: #000000;
+      text-align: center;
+
+      
+  }
+  
+  section {
+    margin-bottom: 20px;
+  }
+  form {
+    
+    width: 600px;
+    height: 500px;
+    margin-top: 20px;
+    align-items: center;
+  
+    padding: 10px;
+    margin: 0 auto;
+    
+  }
+  
+  form div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+  
+  }
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"]{
+    
+    width: 100px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+  
+  }
+  
+  label {
+    
+    flex: 2.5;
+    margin-right: 5px;
+  }
+  
+  input {
+    
+     flex: 3.5;
+  }
+  input[type="text"],
+  input[type="email"],
+  input[type="file"],
+  input[type="checkbox"],
+  input[type="date"] {
+    border: 1px solid #ccc;
+    padding: 5px;
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+  
+  input[type="submit"] {
+    background-color: #156ec2;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+  
+  input[type="submit"]:hover {
+    background-color: #1357c3;
+  }
+  .roles {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.role {
+    display: flex;
+    align-items: center;
+}
+
+.role input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+.form {
+    display: none;
+}
+.role input[type="checkbox"]:checked + .form {
+    display: block;
+}
+/* Style pour les cartes de service */
+.service-card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.service-card .card-body {
+  text-align: center;
+}
+
+.service-card .card-body i {
+  font-size: 48px;
+  color: #007bff; /* Couleur de l'icône */
+}
+
+.service-card .card-body .card-title {
+  font-size: 24px;
+  margin-top: 20px;
+}
+
+.service-card .card-body .card-text {
+  font-size: 16px;
+  color: #6c757d; /* Couleur du texte */
+  margin-bottom: 20px;
+}
+
+.service-card .card-body .btn-primary {
+  background-color: #007bff; /* Couleur du bouton */
+  border-color: #007bff; /* Couleur de la bordure du bouton */
+  font-size: 18px;
+}
+
+.service-card .card-body .btn-primary:hover {
+  background-color: #0056b3; /* Couleur au survol du bouton */
+  border-color: #0056b3; /* Couleur de la bordure au survol du bouton */
+}
+

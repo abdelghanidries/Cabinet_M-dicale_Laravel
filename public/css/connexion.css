@@ -1,0 +1,122 @@
+
+/* Style pour le conteneur principal */
+/* Style pour le conteneur principal */
+.contener {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #4f5bcb;
+  }
+  
+  /* Style pour l'en-tête */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0c63bf;
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Style pour le logo */
+  .logo img {
+    max-height: 60px;
+    max-width: 100px;
+  }
+  
+  /* Style pour la navigation */
+  nav {
+    display: flex;
+    align-items: center;
+  }
+  
+  /* Style pour les éléments de navigation */
+  nav .q,
+  nav .title {
+    margin-left: 20px;
+  }
+  
+  nav .q a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 25px;
+  }
+  
+  nav .title h1 {
+    margin: 0;
+    font-size: 35px;
+    font-weight: bold;
+    color: #333;
+    align-items: center;
+  }
+  
+
+
+.formcontenr{
+
+    display: flex;
+    height: 500px;
+    width: 800px;
+    border: 1px solid black;
+    margin: auto;
+    margin-top: 50px;
+}
+.form{
+display: flex; 
+flex-direction: column;
+width: 50%;
+align-items: center;
+background-color: whitesmoke;
+
+}
+.form h1{
+    font-size: 3rem;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 40px;
+
+}
+.inputs{
+    padding: 12px;
+    width: 65%;
+    margin: 15px;
+    border: 1px solid black ;
+    outline: none;
+    border-radius: 10px;
+}
+.submit{
+    padding: 12px 30px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color:#003366 ;
+    color: white;
+    font-weight: bolder;
+    margin-top: 40px;
+    font-size: large;
+}
+.submit:hover{
+    background-color: white;
+    color: black;
+
+}
+.form a{
+    margin-right: 140px;
+    text-decoration: none;
+    color: black;
+    margin-top: 1px;
+}
+.form a:hover{
+    color:#003366 ;
+}
+.right{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    background-color: #003366;
+}
+.right img{
+    width: 450px;
+    height: 450px;
+
+}
